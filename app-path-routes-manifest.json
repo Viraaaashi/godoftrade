@@ -1,0 +1,16 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/api/crypto/route": "/api/crypto",
+  "/login/page": "/login",
+  "/page": "/",
+  "/test-graph/page": "/test-graph",
+  "/register/page": "/register",
+  "/(dashboard)/chat/page": "/chat",
+  "/(dashboard)/settings/page": "/settings",
+  "/(dashboard)/dashboard/page": "/dashboard",
+  "/(dashboard)/index/page": "/index",
+  "/(dashboard)/statistics/page": "/statistics",
+  "/(dashboard)/wallet/page": "/wallet",
+  "/opengraph-image/route": "/opengraph-image",
+  "/twitter-image/route": "/twitter-image"
+}
